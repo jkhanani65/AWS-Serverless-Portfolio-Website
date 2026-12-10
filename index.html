@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jawwad Khanani | Linux · AWS · DevOps</title>
+  <meta name="description" content="Portfolio of Jawwad Khanani: Linux administration, networking, AWS and DevOps practice." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Ambient background -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo"><span>JK</span>.dev</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow" style="animation-delay:.1s">
+          Welcome to my portfolio <span class="wave"></span>
+        </p>
+        <h1 style="animation-delay:.25s">
+          Hi, I'm <span class="gradient-text">Jawwad Khanani</span>
+        </h1>
+        <p class="typed-line" style="animation-delay:.4s">
+          I'm a <span id="typed" class="typed"></span><span class="caret">|</span>
+        </p>
+        <p class="hero-text" style="animation-delay:.55s">
+          BCA graduate (2018) building reliable systems through Linux administration,
+          networking fundamentals, AWS cloud infrastructure and DevOps practice.
+        </p>
+        <div class="hero-actions" style="animation-delay:.7s">
+          <a href="mailto:khanani65@gmail.com" class="btn btn-primary">
+            <i class="fa-solid fa-envelope"></i> Contact Me
+          </a>
+          <a href="https://github.com/jkhanani65" target="_blank" rel="noopener" class="btn btn-ghost">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+        </div>
+        <div class="visitor-pill" style="animation-delay:.85s">
+          <span class="pulse-dot"></span>
+          <i class="fa-solid fa-eye"></i>
+          <span>Visits</span>
+          <strong data-visit-count> </strong>
+        </div>
+      </div>
+
+      <div class="hero-visual" style="animation-delay:.3s">
+        <div class="photo-wrap">
+          <div class="photo-frame">
+            <img src="assets/jawwad.jpg" alt="Jawwad Khanani"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="photo-fallback">JK</div>
+          </div>
+        </div>
+        <span class="orbit-badge b-linux"><i class="fa-brands fa-linux"></i> Linux</span>
+        <span class="orbit-badge b-aws"><i class="fa-brands fa-aws"></i> AWS</span>
+        <span class="orbit-badge b-net"><i class="fa-solid fa-network-wired"></i> Networking</span>
+        <span class="orbit-badge b-devops"><i class="fa-solid fa-infinity"></i> DevOps</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="about-grid">
+        <div class="reveal left">
+          <p class="tag-label">// About me</p>
+          <h2 class="section-title">Who am I?</h2>
+          <p class="body-text">
+            I graduated with a <strong>Bachelor of Computer Applications (BCA)</strong> in 2018 and have
+            since focused on the infrastructure side of technology: keeping Linux systems secure and
+            healthy, understanding how networks move data, and building on AWS.
+          </p>
+          <p class="body-text">
+            I'm drawn to automation and repeatable processes. I apply DevOps practices to make
+            infrastructure easier to deploy, monitor and maintain. Explore my work on GitHub.
+          </p>
+          <div class="stats">
+            <div class="stat">
+              <span class="stat-num">2018</span>
+              <span class="stat-label">BCA Graduate</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="4">0</span>
+              <span class="stat-label">Core Domains</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-cards reveal right">
+          <a href="mailto:khanani65@gmail.com" class="info-card">
+            <i class="fa-solid fa-envelope"></i>
+            <div><small>Email</small><span>khanani65@gmail.com</span></div>
+            <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+          </a>
+          <a href="https://github.com/jkhanani65" target="_blank" rel="noopener" class="info-card">
+            <i class="fa-brands fa-github"></i>
+            <div><small>GitHub</small><span>github.com/jkhanani65</span></div>
+            <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+          </a>
+          <div class="info-card static">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div><small>Education</small><span>BCA Graduated 2018</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <p class="tag-label reveal">// Skills</p>
+      <h2 class="section-title reveal">What I work with</h2>
+      <p class="section-sub reveal">Core areas of expertise across systems, networking, cloud and DevOps.</p>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal" style="--delay:0s">
+          <div class="skill-icon"><i class="fa-brands fa-linux"></i></div>
+          <h3>Linux Administration</h3>
+          <div class="chips">
+            <span class="chip">File Permissions</span>
+            <span class="chip">Process Management</span>
+            <span class="chip">System Logs</span>
+            <span class="chip">Command Line</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal" style="--delay:.1s">
+          <div class="skill-icon"><i class="fa-solid fa-network-wired"></i></div>
+          <h3>Networking</h3>
+          <div class="chips">
+            <span class="chip">DNS</span>
+            <span class="chip">TCP/IP</span>
+            <span class="chip">Ports</span>
+            <span class="chip">SSH</span>
+            <span class="chip">Firewalls</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal" style="--delay:.2s">
+          <div class="skill-icon"><i class="fa-brands fa-aws"></i></div>
+          <h3>AWS Cloud</h3>
+          <div class="chips">
+            <span class="chip">EC2</span>
+            <span class="chip">VPC</span>
+            <span class="chip">S3</span>
+            <span class="chip">IAM</span>
+            <span class="chip">CloudWatch</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal" style="--delay:.3s">
+          <div class="skill-icon"><i class="fa-solid fa-infinity"></i></div>
+          <h3>DevOps Practice</h3>
+          <div class="chips">
+            <span class="chip">Automation</span>
+            <span class="chip">CI/CD Mindset</span>
+            <span class="chip">Monitoring</span>
+            <span class="chip">Git & GitHub</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION TIMELINE -->
+    <section id="education">
+      <p class="tag-label reveal">// Journey</p>
+      <h2 class="section-title reveal">Education & growth</h2>
+
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <span class="year">2018</span>
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p>Graduated with a foundation in computing, which I have since specialized in
+             through infrastructure, cloud and DevOps work.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="year">Now</span>
+          <h3>Continuous Learning & Hands-on Labs</h3>
+          <p>Practising Linux administration, networking and AWS services, and building
+             projects that I publish on GitHub.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <p class="tag-label reveal">// Projects</p>
+      <h2 class="section-title reveal">Featured work</h2>
+      <p class="section-sub reveal">Hands-on labs and projects. Replace each link with a direct repository URL.</p>
+
+      <div class="projects-grid">
+        <!-- Replace href with your direct repo URLs, e.g. https://github.com/jkhanani65/linux-lab -->
+        <a class="project-card reveal" style="--delay:0s"
+           href="https://github.com/jkhanani65?tab=repositories" target="_blank" rel="noopener">
+          <i class="fa-brands fa-linux project-icon"></i>
+          <h3>Linux Administration Labs</h3>
+          <p>Exercises covering file permissions, process control and log analysis.</p>
+          <div class="tags"><span>Linux</span><span>Logs</span><span>Permissions</span></div>
+          <span class="project-link">Explore on GitHub <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a class="project-card reveal" style="--delay:.1s"
+           href="https://github.com/jkhanani65?tab=repositories" target="_blank" rel="noopener">
+          <i class="fa-brands fa-aws project-icon"></i>
+          <h3>AWS Infrastructure</h3>
+          <p>Designs for VPC networks, EC2 instances, S3 storage and least-privilege IAM.</p>
+          <div class="tags"><span>AWS</span><span>VPC</span><span>IAM</span></div>
+          <span class="project-link">Explore on GitHub <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a class="project-card reveal" style="--delay:.2s"
+           href="https://github.com/jkhanani65?tab=repositories" target="_blank" rel="noopener">
+          <i class="fa-solid fa-infinity project-icon"></i>
+          <h3>DevOps & Monitoring</h3>
+          <p>Automation and monitoring setups using CloudWatch and version-controlled workflows.</p>
+          <div class="tags"><span>DevOps</span><span>CloudWatch</span><span>Git</span></div>
+          <span class="project-link">Explore on GitHub <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+      </div>
+
+      <div class="center reveal" style="margin-top:50px">
+        <a href="https://github.com/jkhanani65?tab=repositories" target="_blank" rel="noopener" class="btn btn-primary">
+          <i class="fa-brands fa-github"></i> View All Repositories
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <p class="tag-label reveal">// Contact</p>
+      <h2 class="section-title reveal">Let's connect</h2>
+      <p class="section-sub reveal" style="margin-inline:auto">
+        Open to conversations about Linux, networking, AWS and DevOps. Reach out anytime.
+      </p>
+      <a href="mailto:khanani65@gmail.com" class="big-email reveal">khanani65@gmail.com</a>
+      <div class="hero-actions center reveal" style="margin-top:36px">
+        <a href="mailto:khanani65@gmail.com" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Email</a>
+        <a href="https://github.com/jkhanani65" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-brands fa-github"></i> GitHub Profile</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p> <span id="year"></span> Jawwad Khanani. Built with HTML, CSS & JS.</p>
+    <p>Visitors: <strong data-visit-count>â€”</strong></p>
+    <p>Hosted on AWS S3 · API Gateway · Lambda</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
